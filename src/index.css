@@ -1,0 +1,33 @@
+:root {
+  --color-bg: #f4f6f8;
+  --color-surface: white;
+  --color-text: #1f2937;
+  --color-primary: #ac4caf;
+  --color-border: #d1d5db;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+button {
+  cursor: pointer;
+  font: inherit;
+}
+
+input {
+  font: inherit;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 0.5rem;
+  }
+}
